@@ -1,5 +1,3 @@
-# 🚀 2026 Dev Roadmap
-
 이 로드맵은 프로젝트의 현재 진행 상황과 향후 계획을 공유하기 위해 작성되었습니다.  
 *This roadmap outlines the current status and future plans for the project.*
 
