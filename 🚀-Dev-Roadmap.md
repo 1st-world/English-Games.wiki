@@ -8,27 +8,25 @@
 
 ### ✅ 완료됨 *(Implemented)*
 - [x] **UI 구조 전면 개편 및 반응형 디자인 고도화**  
-  *(Complete overhaul of UI structure & Enhanced responsive design)*
+  *(Overhauled the UI architecture & Enhanced responsive design)*
 - [x] **코드 전면 리팩토링 및 모듈화**  
-  *(Code refactoring & Modularization)*
-- [x] **다크 모드(자동/토글) 및 고대비 모드 지원**  
-  *(Dark Mode & High Contrast Mode support)*
+  *(Refactored and modularized the codebase)*
+- [x] **다크 모드 및 고대비 모드 지원**  
+  *(Implemented Dark mode and High contrast mode support)*
 - [x] **포커스 관리를 통해 키보드 접근성 개선**  
-  *(Improved keyboard accessibility via Focus management)*
+  *(Improved keyboard accessibility via focus management)*
 - [x] **모바일 터치 반응성 개선**  
   *(Improved touch responsiveness on mobile devices)*
 - [x] **[Wordle] 결과 창 구현 및 공유 기능 추가**  
-  *(Implemented Result modal & Share feature)*
+  *(Implemented the Wordle result modal & Added a share feature)*
 
 ### 🚧 예정 *(In Progress / Scheduled)*
 - [ ] **토스트 메시지 시인성 개선**: 일반 메시지와 시스템 오류 메시지 스타일 구분  
-  *(Improve Toast Message visibility: Distinguish styles for info vs. error)*
-- [ ] **글꼴 로드 방식 최적화**: 브라우저의 '엄격한 추적 방지' 모드 등이 CDN을 차단하여 시스템 기본 글꼴이 적용되는 현상 해결  
-  *(Optimize Font Loading: Fix UX issues where strict tracking prevention blocks CDN fonts)*
+  *(Improve toast message visibility by distinguishing info and error styles)*
 - [ ] **[Wordle] 모바일 레이아웃 개선**: Word Grid 크기 최적화 로직을 통해 세로 공간이 부족한 기기에서의 레이아웃 개선  
-  *(Optimize Grid Sizing: Fix vertical space issues on mobile devices)*
+  *(Optimize Wordle grid sizing to resolve vertical space issues on mobile devices)*
 - [ ] **[Wordle] 결과 창 UX 향상**: 연승 횟수 표시, 승리 시 축하 애니메이션 추가  
-  *(Enhance Result UX: Display win streaks, celebration animations)*
+  *(Enhance the Wordle result UX by displaying win streaks and adding celebration animations)*
 
 ---
 
@@ -36,13 +34,13 @@
 **Goal: Feature Expansion & Navigation Optimization**
 
 - [ ] **메인 로비 UI/UX 개편**  
-  *(Main Lobby UI/UX Revamp)*
+  *(Revamp the main lobby UI/UX)*
 - [ ] **지원 언어 추가**  
-  *(Add Language Support / i18n)*
+  *(Add multi-language support (i18n))*
 - [ ] **전역 환경 설정 접근 경로 최적화**  
-  *(Direct access to Global Settings without returning to Lobby)*
+  *(Direct access to global settings without returning to the lobby)*
 - [ ] **[Wordle] 단어 글자 수 선택 기능 추가**  
-  *(Option to select Word Length)*
+  *(Add an option to select word length in Wordle)*
 
 ---
 
@@ -50,6 +48,6 @@
 **Goal: New Content & Long-term Growth**
 
 - [ ] **신규 게임 콘텐츠 추가**  
-  *(Add New Games)*
+  *(Add new game content)*
 - [ ] **TBD**  
-  *(To Be Determined)*
+  *(To be determined)*
