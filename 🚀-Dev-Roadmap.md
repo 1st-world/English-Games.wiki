@@ -4,27 +4,22 @@
 ---
 
 ## 📅 Q1 2026
-**Current Focus: Core Stability & UX Improvement**
+**Goal: Core Stability & UI/UX Improvement**
 
-### ✅ 완료됨 *(Implemented)*
 - [x] **UI 구조 전면 개편 및 반응형 디자인 고도화**  
   *(Overhauled the UI architecture & Enhanced responsive design)*
 - [x] **코드 전면 리팩토링 및 모듈화**  
   *(Refactored and modularized the codebase)*
+- [x] **외부 API 의존성 축소를 위한 데이터 처리 내재화**  
+  *(Reduced external API reliance by internalizing data processing)*
 - [x] **다크 모드 및 고대비 모드 지원**  
   *(Implemented Dark mode and High contrast mode support)*
-- [x] **포커스 관리를 통해 키보드 접근성 개선**  
+- [x] **포커스 관리를 통한 키보드 접근성 개선**  
   *(Enhanced keyboard accessibility through focus management)*
 - [x] **모바일 터치 반응성 개선**  
   *(Improved touch responsiveness on mobile devices)*
 - [x] **[Wordle] 인코딩 링크 기반 '챌린지 공유' 기능 추가**  
   *(Implemented "Share Challenge" via encoded puzzle links in Wordle)*
-
-### 🚧 예정 *(In Progress / Scheduled)*
-- [ ] **토스트 메시지 시인성 개선**: 일반 메시지와 시스템 오류 메시지 스타일 구분  
-  *(Improve toast message visibility by distinguishing info and error styles)*
-- [ ] **[Wordle] 결과 창 UX 향상**: 연승 횟수 표시, 승리 시 축하 애니메이션 추가  
-  *(Enhance the Wordle result UX by displaying win streaks and adding celebration animations)*
 
 ---
 
