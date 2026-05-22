@@ -3,7 +3,7 @@
 
 ---
 
-## 📅 Q1 2026
+## 📅 Q1-Q2 2026
 **Goal: Core Stability & UI/UX Improvement**
 
 - [x] **UI 구조 전면 개편 및 반응형 디자인 고도화**  
@@ -23,7 +23,7 @@
 
 ---
 
-## 📅 Q2 2026
+## 📅 Q3 2026
 **Goal: Product Refinement & Global Expansion**
 
 - [ ] **지원 언어 추가**  
@@ -37,7 +37,7 @@
 
 ---
 
-## 📅 Q3-Q4 2026
+## 📅 Q4 2026
 **Goal: New Content & Long-term Growth**
 
 - [ ] **메인 로비 UI/UX 개편**  
